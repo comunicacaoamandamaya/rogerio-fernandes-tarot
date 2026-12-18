@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rogério Fernandes · Tarot</title>
+<meta name="claude:search" content="Site de um tarólogo e pai de santo que lê tarot e baralho cigano e mostra como as cartas podem ajudar no amor, na carreira, nas finanças, na família e no autoconhecimento. O visitante conhece as áreas de leitura, os benefícios, a tabela de valores das consultas online e presenciais e monta uma mensagem de agendamento para enviar pelo WhatsApp. Visual noturno em azul-marinho aveludado com detalhes dourados, estrelas e tipografia decorativa, no estilo de sites de taróloga e leitura de cartas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Cinzel:wght@400;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0a1230;--deep:#060b20;--velvet:#121d4a;--panel:#0f1a42;--ink:#eef0f8;--soft:#b9c0db;--gold:#d9b872;--gold2:#f3dea5;--line:rgba(217,184,114,.35)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--deep);color:var(--ink);font:300 17px/1.65 Jost,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Cinzel,serif;font-weight:600;line-height:1.1;margin:0}
+h2{font-size:clamp(30px,4.5vw,46px);color:var(--gold2)}
+h3{font-size:20px;color:var(--gold2)}
+p{margin:0 0 1em}
+a{color:var(--gold2)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.sky{background:
+ radial-gradient(1px 1px at 12% 18%,#fff8,transparent),radial-gradient(1px 1px at 78% 12%,#fff9,transparent),
+ radial-gradient(1.5px 1.5px at 42% 66%,#fff7,transparent),radial-gradient(1px 1px at 88% 72%,#fff8,transparent),
+ radial-gradient(1px 1px at 24% 84%,#fff6,transparent),radial-gradient(1.5px 1.5px at 62% 30%,#fffa,transparent),
+ radial-gradient(1px 1px at 6% 52%,#fff7,transparent),radial-gradient(1px 1px at 52% 8%,#fff7,transparent),
+ radial-gradient(ellipse 80% 60% at 70% 20%,#1c2a66 0%,transparent 60%),
+ radial-gradient(ellipse 70% 70% at 10% 90%,#16225a 0%,transparent 60%),var(--bg)}
+.star{display:inline-block;width:1em;height:1em;fill:var(--gold)}
+.eyebrow{display:flex;align-items:center;gap:10px;color:var(--gold);font-family:"Cormorant Garamond",serif;font-style:italic;font-size:21px;margin-bottom:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 26px;border-radius:999px;font:500 16px Jost,sans-serif;text-decoration:none;cursor:pointer;border:1px solid var(--gold);transition:.2s}
+.btn.solid{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#141a33}
+.btn.ghost{color:var(--gold2);background:transparent}
+.btn:hover{transform:translateY(-1px);box-shadow:0 6px 24px #d9b87233}
+:focus-visible{outline:2px solid var(--gold2);outline-offset:3px}
+
+/* nav */
+header{position:sticky;top:0;z-index:10;background:#060b20e6;backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
+.logo{font-family:"Cinzel Decorative",serif;font-weight:700;font-size:20px;color:var(--gold2);text-decoration:none;white-space:nowrap}
+nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0}
+nav ul a{color:var(--soft);text-decoration:none;font-size:15px}
+nav ul a:hover{color:var(--gold2)}
+nav .btn{min-height:40px;padding:0 18px;font-size:14px}
+@media(max-width:860px){nav ul{display:none}}
+
+/* hero */
+.hero{padding:clamp(40px,7vw,90px) 0 clamp(56px,8vw,110px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,5vw,72px);align-items:center}
+.hero h1{font-family:"Cinzel Decorative",serif;font-weight:700;font-size:clamp(40px,7vw,78px);line-height:1;color:#fff;letter-spacing:.01em}
+.hero h1 span{display:block;font-family:Cinzel,serif;font-weight:400;font-size:.36em;letter-spacing:.28em;color:var(--gold);margin-top:14px}
+.hero .lead{font-family:"Cormorant Garamond",serif;font-size:clamp(22px,2.4vw,27px);line-height:1.35;color:var(--ink);margin:26px 0 30px;max-width:30ch}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.chips{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:34px;color:var(--soft);font-size:15px}
+.chips b{color:var(--gold2);font-weight:500}
+.portrait{position:relative;justify-self:center;width:min(100%,440px)}
+.arch{aspect-ratio:4/5;border-radius:220px 220px 18px 18px;overflow:hidden;border:1px solid var(--gold);padding:10px;background:#0d1641}
+.arch img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;border-radius:210px 210px 10px 10px;display:block}
+.portrait::before{content:"";position:absolute;inset:-18px;border:1px solid var(--line);border-radius:240px 240px 26px 26px;pointer-events:none}
+.portrait .s1,.portrait .s2,.portrait .s3{position:absolute;fill:var(--gold2)}
+.s1{width:38px;height:38px;top:-6px;right:-22px}
+.s2{width:22px;height:22px;bottom:70px;left:-34px}
+.s3{width:16px;height:16px;top:120px;left:-20px;fill:#fff!important}
+.badge{position:absolute;left:50%;bottom:-22px;transform:translateX(-50%);white-space:nowrap;background:var(--deep);border:1px solid var(--gold);color:var(--gold2);padding:9px 20px;border-radius:999px;font-family:"Cormorant Garamond",serif;font-style:italic;font-size:19px}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.portrait{order:-1;width:min(78%,360px)}}
+
+/* areas */
+section{padding:clamp(64px,9vw,110px) 0}
+.head{max-width:680px;margin-bottom:46px}
+.head p{color:var(--soft);font-size:18px;margin-top:16px}
+.areas{background:var(--velvet);background-image:radial-gradient(ellipse 90% 80% at 50% 0%,#1b2a6b 0%,transparent 70%)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,280px));justify-content:center;gap:34px 30px}
+@media(max-width:960px){.grid{grid-template-columns:repeat(2,minmax(0,280px))}}
+@media(max-width:560px){.grid{grid-template-columns:minmax(0,300px)}}
+.tip{text-align:center;color:var(--gold);font-family:"Cormorant Garamond",serif;font-style:italic;font-size:19px;margin:-18px 0 34px}
+.card{aspect-ratio:5/8;perspective:1200px;cursor:pointer;outline:none}
+.card .in{position:relative;width:100%;height:100%;transition:transform .8s cubic-bezier(.2,.7,.2,1);transform-style:preserve-3d}
+.card:hover .in,.card.open .in,.card:focus-visible .in{transform:rotateY(180deg)}
+.card:focus-visible{outline:2px solid var(--gold2);outline-offset:6px;border-radius:16px}
+.f{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:16px;border:1px solid var(--gold);padding:14px;box-shadow:0 18px 40px #0009}
+.f>div{height:100%;border:1px solid var(--line);border-radius:10px;display:flex;flex-direction:column;align-items:center;text-align:center;padding:18px 16px}
+.front{background:radial-gradient(ellipse at 50% 40%,#1b2a6b 0%,#0b143a 70%)}
+.front .num{font-family:Cinzel,serif;color:var(--gold);font-size:16px;letter-spacing:.2em}
+.front .mid{flex:1;display:grid;place-items:center;position:relative;width:100%}
+.front .mid::before{content:"";position:absolute;width:120px;height:120px;border:1px solid var(--line);border-radius:50%}
+.front svg.ic{width:64px;height:64px;stroke:var(--gold2);fill:none;stroke-width:1.2}
+.front .mini{position:absolute;width:10px;height:10px;fill:var(--gold)}
+.front h3{font-size:16px;letter-spacing:.06em;border-top:1px solid var(--line);padding-top:12px;width:100%}
+.back{transform:rotateY(180deg);background:linear-gradient(170deg,#16235c,#0a1230)}
+.back>div{justify-content:center;gap:12px}
+.back h3{font-size:18px}
+.back p{color:var(--soft);margin:0;font-size:15px;line-height:1.55}
+.back .q{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:18px;color:var(--gold2)}
+.back svg{width:16px;height:16px;fill:var(--gold)}
+
+/* benefits */
+.benefits .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,6vw,80px);align-items:start}
+@media(max-width:820px){.benefits .wrap{grid-template-columns:1fr}}
+.blist{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.blist li{display:grid;grid-template-columns:34px minmax(0,1fr);gap:14px;padding:20px 0;border-bottom:1px solid var(--line)}
+.blist li:first-child{border-top:1px solid var(--line)}
+.blist svg{width:22px;height:22px;fill:var(--gold);margin-top:4px}
+.blist b{display:block;font-family:Cinzel,serif;font-weight:600;color:var(--gold2);font-size:18px;margin-bottom:2px}
+.blist span{color:var(--soft);font-size:16px}
+.quote{margin-top:34px;font-family:"Cormorant Garamond",serif;font-style:italic;font-size:26px;line-height:1.3;color:var(--ink);border-left:2px solid var(--gold);padding-left:20px}
+
+/* prices */
+.prices{background:var(--velvet);background-image:radial-gradient(ellipse 70% 70% at 80% 100%,#1d2c70 0%,transparent 65%)}
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;align-items:stretch}
+@media(max-width:900px){.plans{grid-template-columns:1fr}}
+.plan{background:#0b143a;border:1px solid var(--line);border-radius:22px;padding:34px 28px;display:flex;flex-direction:column}
+.plan.main{background:linear-gradient(180deg,#16235c,#0b143a);border-color:var(--gold);box-shadow:0 20px 60px #0008}
+.plan .tag{align-self:flex-start;font-size:13px;color:#141a33;background:var(--gold);border-radius:999px;padding:3px 12px;margin-bottom:16px;font-weight:500}
+.plan h3{font-size:22px}
+.plan .desc{color:var(--soft);font-size:15px;margin:10px 0 22px}
+.row{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:14px 0;border-top:1px dashed var(--line)}
+.row span{color:var(--ink)}
+.row strong{font-family:Cinzel,serif;font-weight:600;font-size:30px;color:var(--gold2);white-space:nowrap}
+.row strong small{font-size:15px;margin-right:4px;color:var(--gold)}
+.plan .btn{margin-top:auto}
+.plan .sp{flex:1;min-height:20px}
+.send{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:30px}
+@media(max-width:900px){.send{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.send div{border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;gap:12px;align-items:center;background:#0b143a}
+.send svg{width:30px;height:30px;flex:none;stroke:var(--gold);fill:none;stroke-width:1.4}
+.send b{display:block;color:var(--gold2);font-weight:500}
+.send span{color:var(--soft);font-size:14px}
+.note{text-align:center;color:var(--soft);font-size:15px;margin-top:28px}
+
+/* about */
+.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,80px);align-items:center}
+@media(max-width:820px){.about .wrap{grid-template-columns:1fr}}
+.spread{position:relative;height:340px}
+.tc{position:absolute;width:150px;height:250px;border-radius:12px;border:1px solid var(--gold);background:linear-gradient(160deg,#1a2866,#0b143a);display:grid;place-items:center;box-shadow:0 18px 40px #0009}
+.tc::after{content:"";position:absolute;inset:8px;border:1px solid var(--line);border-radius:8px}
+.tc svg{width:64px;height:64px;stroke:var(--gold2);fill:none;stroke-width:1.2}
+.tc:nth-child(1){left:calc(50% - 230px);top:50px;transform:rotate(-12deg)}
+.tc:nth-child(2){left:calc(50% - 75px);top:10px;z-index:2}
+.tc:nth-child(3){left:calc(50% + 80px);top:50px;transform:rotate(12deg)}
+@media(max-width:480px){.tc{width:110px;height:184px}.tc:nth-child(1){left:calc(50% - 165px)}.tc:nth-child(2){left:calc(50% - 55px)}.tc:nth-child(3){left:calc(50% + 55px)}.spread{height:260px}}
+.about p{color:var(--soft)}
+
+/* how */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;counter-reset:s}
+@media(max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.steps{grid-template-columns:1fr}}
+.step{border-top:1px solid var(--gold);padding-top:20px}
+.step svg{width:26px;height:26px;fill:var(--gold);margin-bottom:10px}
+.step p{color:var(--soft);font-size:16px;margin-top:8px}
+
+/* faq */
+.faq{background:var(--velvet)}
+details{border-bottom:1px solid var(--line);padding:4px 0}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:56px;font-family:Cinzel,serif;font-size:18px;color:var(--gold2)}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:26px;color:var(--gold);transition:.2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--soft);max-width:70ch}
+.faq .wrap{max-width:900px}
+
+/* contact */
+.contact .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,6vw,80px)}
+@media(max-width:820px){.contact .wrap{grid-template-columns:1fr}}
+form{background:#0b143a;border:1px solid var(--line);border-radius:22px;padding:clamp(22px,4vw,36px);display:grid;gap:16px}
+label{display:grid;gap:6px;font-size:15px;color:var(--soft)}
+input,select,textarea{font:16px Jost,sans-serif;color:var(--ink);background:#060b20;border:1px solid var(--line);border-radius:12px;padding:12px 14px;min-height:48px;width:100%}
+textarea{min-height:110px;resize:vertical}
+select option{background:#0b143a}
+.out{background:#060b20;border:1px dashed var(--gold);border-radius:12px;padding:14px;font-size:15px;white-space:pre-wrap;color:var(--ink)}
+.ok{color:var(--gold2);font-size:14px;min-height:1.2em}
+.contact .info p{color:var(--soft)}
+.contact .info .line{display:flex;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.contact .info .line svg{width:20px;height:20px;fill:var(--gold);flex:none}
+
+.wa-float{position:fixed;right:20px;bottom:20px;z-index:20;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 30px #0009;animation:pulse 2.6s ease-out infinite}
+.wa-float svg{width:32px;height:32px;fill:#fff}
+@keyframes pulse{0%{box-shadow:0 0 0 0 #25d36699,0 10px 30px #0009}70%{box-shadow:0 0 0 18px #25d36600,0 10px 30px #0009}100%{box-shadow:0 0 0 0 #25d36600,0 10px 30px #0009}}
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--soft);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+footer .logo{font-size:17px}
+/* motion */
+@keyframes tw{0%,100%{opacity:1;transform:scale(1) rotate(0)}50%{opacity:.35;transform:scale(.7) rotate(45deg)}}
+@keyframes fl{0%,100%{transform:translateY(0) rotate(var(--r,0deg))}50%{transform:translateY(-14px) rotate(var(--r,0deg))}}
+@keyframes sh{0%{background-position:200% 0}100%{background-position:-200% 0}}
+@keyframes shoot{0%{transform:translate(0,0) rotate(-25deg);opacity:0}5%{opacity:1}22%{transform:translate(-60vw,28vw) rotate(-25deg);opacity:0}100%{opacity:0;transform:translate(-60vw,28vw) rotate(-25deg)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+.portrait svg,.eyebrow .star{animation:tw 3.2s ease-in-out infinite}
+.s2{animation-delay:1.1s!important}.s3{animation-delay:2s!important}
+.tc{animation:fl 6s ease-in-out infinite}
+.tc:nth-child(1){--r:-12deg;animation-delay:-2s}.tc:nth-child(3){--r:12deg;animation-delay:-4s}
+.tc:nth-child(2) svg{animation:spin 40s linear infinite}
+.hero h1{background:linear-gradient(100deg,#fff 0%,#fff 40%,var(--gold2) 50%,#fff 60%,#fff 100%);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sh 7s linear infinite}
+.hero h1 span{-webkit-text-fill-color:var(--gold);color:var(--gold)}
+.hero,.contact{position:relative;overflow:hidden}
+.hero>.wrap,.contact>.wrap{position:relative;z-index:1}
+.shoot{position:absolute;top:8%;right:-10%;width:160px;height:2px;border-radius:2px;background:linear-gradient(90deg,#fff,transparent);opacity:0;animation:shoot 9s ease-out infinite;pointer-events:none}
+.shoot.b{top:30%;right:20%;width:110px;animation-delay:4.5s;animation-duration:11s}
+.dust{position:absolute;inset:0;pointer-events:none}
+.dust i{position:absolute;width:3px;height:3px;border-radius:50%;background:var(--gold2);box-shadow:0 0 8px var(--gold2);animation:tw 4s ease-in-out infinite}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform .9s ease}
+.rv.in{opacity:1;transform:none}
+.btn.solid{background-size:200% 100%;background-image:linear-gradient(100deg,var(--gold) 0%,var(--gold2) 45%,#fff6d8 50%,var(--gold2) 55%,var(--gold) 100%);animation:sh 5s linear infinite}
+.plan{transition:transform .35s ease,border-color .35s ease,box-shadow .35s}
+.plan:hover{transform:translateY(-6px);border-color:var(--gold);box-shadow:0 18px 50px #0008}
+.card .front .mid::before{animation:tw 5s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}.shoot{display:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><defs><symbol id="st" viewBox="0 0 24 24"><path d="M12 0C12.9 7.6 16.4 11.1 24 12C16.4 12.9 12.9 16.4 12 24C11.1 16.4 7.6 12.9 0 12C7.6 11.1 11.1 7.6 12 0Z"/></symbol></defs></svg>
+
+<header><div class="wrap"><nav>
+  <a class="logo" href="#inicio">Rogério Fernandes</a>
+  <ul>
+    <li><a href="#areas">Áreas da vida</a></li>
+    <li><a href="#beneficios">Benefícios</a></li>
+    <li><a href="#valores">Valores</a></li>
+    <li><a href="#sobre">Sobre</a></li>
+    <li><a href="#faq">Dúvidas</a></li>
+  </ul>
+  <a class="btn solid" href="#agendar">Agendar</a>
+</nav></div></header>
+
+<main>
+<section class="hero sky" id="inicio">
+  <div class="dust" aria-hidden="true"></div><div class="shoot" aria-hidden="true"></div><div class="shoot b" aria-hidden="true"></div>
+  <div class="wrap">
+    <div>
+      <div class="eyebrow"><svg class="star"><use href="#st"/></svg>Tarot e baralho cigano</div>
+      <h1>Rogério Fernandes<span>TARÓLOGO · PAI DE SANTO</span></h1>
+      <p class="lead">As cartas não decidem por você — elas iluminam o caminho para que você escolha com mais clareza.</p>
+      <div class="cta">
+        <a class="btn solid" href="#valores">Ver consultas e valores</a>
+        <a class="btn ghost" href="#areas">Como o tarot ajuda</a>
+      </div>
+      <div class="chips">
+        <div>Consulta completa a partir de <b>R$ 65</b></div>
+        <div>Perguntas avulsas a partir de <b>R$ 10</b></div>
+        <div>Atendimento <b>online e presencial</b></div>
+      </div>
+    </div>
+    <div class="portrait">
+      <div class="arch"><img src="rogerio.jpg" alt="Rogério Fernandes sorrindo à mesa, com cartas de tarot abertas sobre um pano de veludo"></div>
+      <svg class="s1"><use href="#st"/></svg><svg class="s2"><use href="#st"/></svg><svg class="s3"><use href="#st"/></svg>
+      <div class="badge">clareza · acolhimento · direção</div>
+    </div>
+  </div>
+</section>
+
+<section class="areas" id="areas">
+  <div class="wrap">
+    <div class="head">
+      <div class="eyebrow"><svg class="star"><use href="#st"/></svg>Várias frentes da vida</div>
+      <h2>Onde o tarot pode colaborar com você</h2>
+      <p>O tarot é uma ferramenta de reflexão. Cada leitura ajuda a enxergar o momento presente, as tendências e as escolhas possíveis em qualquer área que esteja pedindo atenção.</p>
+    </div>
+    <p class="tip">Passe o mouse ou toque em uma carta para revelá-la</p>
+    <div class="grid" id="areaGrid"></div>
+  </div>
+</section>
+
+<section class="benefits sky" id="beneficios">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow"><svg class="star"><use href="#st"/></svg>Por que fazer uma leitura</div>
+      <h2>Os benefícios de uma consulta</h2>
+      <p class="quote">Uma boa leitura não tira o seu poder de escolha. Ela devolve esse poder com mais consciência.</p>
+    </div>
+    <ul class="blist" id="benList"></ul>
+  </div>
+</section>
+
+<section class="prices" id="valores">
+  <div class="wrap">
+    <div class="head">
+      <div class="eyebrow"><svg class="star"><use href="#st"/></svg>Consultas e valores</div>
+      <h2>Escolha a leitura ideal para o seu momento</h2>
+      <p>Da consulta completa, para olhar a vida com profundidade, às perguntas avulsas, para quando você precisa de uma resposta pontual.</p>
+    </div>
+    <div class="plans">
+      <div class="plan main">
+        <span class="tag">Mais completa</span>
+        <h3>Consulta completa</h3>
+        <p class="desc">Tempo para abrir as cartas sobre vários temas, conversar e aprofundar cada resposta.</p>
+        <div class="row"><span>Online · 1 hora</span><strong><small>R$</small>120</strong></div>
+        <div class="row"><span>Online · 30 minutos</span><strong><small>R$</small>65</strong></div>
+        <div class="row"><span>Presencial · Salesópolis</span><strong><small>R$</small>150</strong></div>
+        <div class="sp"></div>
+        <a class="btn solid" href="#agendar" data-s="Consulta completa — 1 hora (R$ 120)">Agendar consulta</a>
+      </div>
+      <div class="plan">
+        <h3>Perguntas de sim ou não</h3>
+        <p class="desc">Para uma dúvida objetiva, com resposta direta das cartas.</p>
+        <div class="row"><span>1 pergunta</span><strong><small>R$</small>10</strong></div>
+        <div class="row"><span>2 perguntas</span><strong><small>R$</small>15</strong></div>
+        <div class="sp"></div>
+        <a class="btn ghost" href="#agendar" data-s="Pergunta de sim ou não — 1 pergunta (R$ 10)">Fazer minha pergunta</a>
+      </div>
+      <div class="plan">
+        <h3>Perguntas detalhadas</h3>
+        <p class="desc">Uma leitura explicada sobre uma situação específica, com contexto e conselho.</p>
+        <div class="row"><span>1 pergunta</span><strong><small>R$</small>15</strong></div>
+        <div class="row"><span>2 perguntas</span><strong><small>R$</small>25</strong></div>
+        <div class="sp"></div>
+        <a class="btn ghost" href="#agendar" data-s="Pergunta detalhada — 1 pergunta (R$ 15)">Fazer minha pergunta</a>
+      </div>
+    </div>
+    <div class="send" id="sendList"></div>
+    <p class="note">Duas perguntas sempre saem com desconto: vale juntar as dúvidas numa só leitura.</p>
+  </div>
+</section>
+
+<section class="about sky" id="sobre">
+  <div class="wrap">
+    <div class="spread" aria-hidden="true">
+      <div class="tc"><svg viewBox="0 0 64 64"><path d="M40 10a22 22 0 1 0 14 38A18 18 0 0 1 40 10z"/></svg></div>
+      <div class="tc"><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="11"/><path d="M32 6v10M32 48v10M6 32h10M48 32h10M13.6 13.6l7 7M43.4 43.4l7 7M13.6 50.4l7-7M43.4 20.6l7-7"/></svg></div>
+      <div class="tc"><svg viewBox="0 0 64 64"><path d="M32 6C33.6 22 42 30.4 58 32C42 33.6 33.6 42 32 58C30.4 42 22 33.6 6 32C22 30.4 30.4 22 32 6Z"/></svg></div>
+    </div>
+    <div>
+      <div class="eyebrow"><svg class="star"><use href="#st"/></svg>Quem lê as cartas</div>
+      <h2>Sobre Rogério</h2>
+      <p style="margin-top:18px">Rogério Fernandes é pai de santo e conduz uma casa de Preto Velho, onde a escuta, a paciência e a sabedoria dos mais velhos guiam cada atendimento. Nas leituras, trabalha com o tarot e com o baralho cigano.</p>
+      <p>Cada consulta é feita com linguagem simples e muito respeito pela história de quem chega: uma conversa franca sobre o seu momento, o que está acontecendo, o que pode vir e quais caminhos estão nas suas mãos.</p>
+      <p>Sem fatalismo e sem medo: as cartas são um espelho que ajuda a pensar, decidir e seguir em frente com mais leveza.</p>
+      <a class="btn ghost" href="#agendar" style="margin-top:10px">Conversar com o Rogério</a>
+    </div>
+  </div>
+</section>
+
+<section class="how" id="como">
+  <div class="wrap">
+    <div class="head">
+      <div class="eyebrow"><svg class="star"><use href="#st"/></svg>Passo a passo</div>
+      <h2>Como funciona</h2>
+    </div>
+    <div class="steps" id="stepList"></div>
+  </div>
+</section>
+
+<section class="faq" id="faq">
+  <div class="wrap">
+    <div class="head">
+      <div class="eyebrow"><svg class="star"><use href="#st"/></svg>Dúvidas frequentes</div>
+      <h2>Antes de tirar as cartas</h2>
+    </div>
+    <div id="faqList"></div>
+  </div>
+</section>
+
+<section class="contact sky" id="agendar">
+  <div class="dust" aria-hidden="true"></div><div class="shoot b" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="info">
+      <div class="eyebrow"><svg class="star"><use href="#st"/></svg>Agendamento</div>
+      <h2>Vamos abrir as cartas?</h2>
+      <p style="margin-top:18px">Escolha a leitura, escreva um pouco sobre o que deseja perguntar e envie a mensagem pronta direto no WhatsApp do Rogério.</p>
+      <div class="line"><svg><use href="#st"/></svg><span>WhatsApp: <a href="https://wa.me/5511972359594">+55 11 97235-9594</a></span></div>
+      <div class="line"><svg><use href="#st"/></svg><span>Presencial: Salesópolis (SP)</span></div>
+      <div class="line"><svg><use href="#st"/></svg><span>Respostas em áudio, vídeo gravado ou por chamada</span></div>
+      <div class="line"><svg><use href="#st"/></svg><span>Instagram: perfil a informar</span></div>
+    </div>
+    <form id="f" novalidate>
+      <label>Seu nome<input id="nome" autocomplete="name" placeholder="Como posso te chamar?"></label>
+      <label>Tipo de leitura<select id="serv"></select></label>
+      <label>Sobre o que você quer perguntar?<textarea id="tema" placeholder="Ex.: quero entender melhor um momento no trabalho"></textarea></label>
+      <div class="out" id="msg" aria-live="polite"></div>
+      <a class="btn solid" id="wa" href="https://wa.me/5511972359594">Enviar pelo WhatsApp</a>
+      <button class="btn ghost" type="submit">Copiar mensagem</button>
+      <div class="ok" id="ok"></div>
+    </form>
+  </div>
+</section>
+</main>
+
+<a class="wa-float" href="https://api.whatsapp.com/send/?phone=5511972359594" aria-label="Falar com Rogério no WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.4.7 4.7 1.9 6.7L3 29l6.9-2.2c1.9 1 4 1.6 6.1 1.6 7 0 12.7-5.7 12.7-12.7S23 3 16 3zm0 23.2c-2 0-3.9-.5-5.5-1.5l-.4-.2-4.1 1.3 1.3-4-.3-.4c-1.1-1.7-1.7-3.7-1.7-5.8C5.3 9.8 10.1 5.1 16 5.1s10.6 4.7 10.6 10.5S21.9 26.2 16 26.2zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.5-1.6-.9-.8-1.6-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.7 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg></a>
+<footer><div class="wrap">
+  <a class="logo" href="#inicio">Rogério Fernandes</a>
+  <span>O tarot é uma ferramenta de autoconhecimento e não substitui acompanhamento médico, psicológico, jurídico ou financeiro.</span>
+</div></footer>
+
+<script>
+{
+const icons={
+ amor:'<path d="M24 41S7 31 7 18a9 9 0 0 1 17-4 9 9 0 0 1 17 4c0 13-17 23-17 23z"/>',
+ carreira:'<circle cx="24" cy="24" r="17"/><path d="M24 11l4 13-4 13-4-13z"/><circle cx="24" cy="24" r="2"/>',
+ dinheiro:'<circle cx="24" cy="24" r="16"/><circle cx="24" cy="24" r="11"/><path d="M24 17v14M20 20h6a2.5 2.5 0 0 1 0 5h-4a2.5 2.5 0 0 0 0 5h6"/>',
+ eu:'<path d="M5 24s7-12 19-12 19 12 19 12-7 12-19 12S5 24 5 24z"/><circle cx="24" cy="24" r="6"/><path d="M24 4v4M24 40v4"/>',
+ familia:'<path d="M8 22L24 9l16 13v18H8z"/><path d="M20 40V30h8v10"/>',
+ espirito:'<path d="M30 8a16 16 0 1 0 10 28A13 13 0 0 1 30 8z"/><path d="M36 10c.4 3 1.8 4.4 4.8 4.8-3 .4-4.4 1.8-4.8 4.8-.4-3-1.8-4.4-4.8-4.8 3-.4 4.4-1.8 4.8-4.8z"/>'
+};
+const areas=[
+ ['amor','Amor e relacionamentos','Entender sentimentos, padrões que se repetem e o rumo de uma relação — ou de um novo encontro.','Essa pessoa é para mim?'],
+ ['carreira','Carreira e propósito','Ler o momento profissional, oportunidades, mudanças de emprego e o caminho que faz sentido para você.','É hora de mudar de trabalho?'],
+ ['dinheiro','Finanças e decisões','Ganhar perspectiva antes de um negócio, investimento ou grande compra, olhando riscos e tendências.','Vale a pena seguir com esse projeto?'],
+ ['eu','Autoconhecimento','Reconhecer bloqueios, forças e emoções que estão guiando suas escolhas sem que você perceba.','O que está me travando agora?'],
+ ['familia','Família e amizades','Compreender conflitos, aproximar pessoas e encontrar a melhor forma de lidar com quem você ama.','Como melhorar a relação em casa?'],
+ ['espirito','Ciclos e espiritualidade','Perceber o fim e o começo de fases, e o que cada ciclo veio ensinar na sua jornada.','Que fase estou começando?']
+];
+const roman=['I','II','III','IV','V','VI'];
+const grid=document.getElementById('areaGrid');
+grid.innerHTML=areas.map(([k,t,d,q],i)=>`<article class="card" tabindex="0" aria-label="${t}"><div class="in">
+<div class="f front"><div><span class="num">${roman[i]}</span><div class="mid"><svg class="ic" viewBox="0 0 48 48">${icons[k]}</svg><svg class="mini" style="top:18%;right:22%"><use href="#st"/></svg><svg class="mini" style="bottom:20%;left:20%"><use href="#st"/></svg></div><h3>${t}</h3></div></div>
+<div class="f back"><div><svg><use href="#st"/></svg><h3>${t}</h3><p>${d}</p><span class="q">“${q}”</span></div></div>
+</div></article>`).join('');
+grid.querySelectorAll('.card').forEach(c=>{c.addEventListener('click',()=>c.classList.toggle('open'));c.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();c.classList.toggle('open');}});});
+
+const ben=[
+ ['Clareza','Organiza os pensamentos e mostra a situação por outros ângulos.'],
+ ['Decisões mais seguras','Ajuda a pesar caminhos possíveis antes de dar o próximo passo.'],
+ ['Autoconhecimento','Revela emoções, medos e desejos que influenciam suas escolhas.'],
+ ['Acolhimento','Um espaço de escuta, sem julgamentos, para falar do que pesa.'],
+ ['Novas perspectivas','Traz conselhos práticos e símbolos que inspiram a agir diferente.'],
+ ['Leveza','Sair da dúvida que gira em círculos e seguir com mais tranquilidade.']
+];
+document.getElementById('benList').innerHTML=ben.map(([b,s])=>`<li><svg><use href="#st"/></svg><div><b>${b}</b><span>${s}</span></div></li>`).join('');
+
+const steps=[
+ ['Escolha a leitura','Consulta online de 30 min ou 1 h, consulta presencial, ou perguntas avulsas de sim/não ou detalhadas.'],
+ ['Envie sua mensagem','Conte o tema ou escreva suas perguntas e combine o melhor horário.'],
+ ['As cartas são abertas','Rogério faz a tiragem com atenção total à sua questão.'],
+ ['Receba a orientação','A leitura chega pelo WhatsApp em áudio ou vídeo gravado, por chamada, ou pessoalmente em Salesópolis.']
+];
+const send=[
+ ['<path d="M24 6a6 6 0 0 0-6 6v12a6 6 0 0 0 12 0V12a6 6 0 0 0-6-6zM12 24a12 12 0 0 0 24 0M24 36v6"/>','Áudio','gravado no WhatsApp'],
+ ['<rect x="5" y="13" width="26" height="22" rx="4"/><path d="M31 21l12-7v20l-12-7"/>','Vídeo','gravado no WhatsApp'],
+ ['<path d="M14 6l6 10-4 4c2 5 7 10 12 12l4-4 10 6-3 6c-14 0-30-16-30-30z"/>','Chamada','ao vivo, por call'],
+ ['<path d="M24 44S10 30 10 19a14 14 0 0 1 28 0c0 11-14 25-14 25z"/><circle cx="24" cy="19" r="5"/>','Presencial','em Salesópolis']
+];
+document.getElementById('sendList').innerHTML=send.map(([p,b,s])=>`<div><svg viewBox="0 0 48 48">${p}</svg><p style="margin:0"><b>${b}</b><span>${s}</span></p></div>`).join('');
+document.getElementById('stepList').innerHTML=steps.map(([t,d])=>`<div class="step"><svg><use href="#st"/></svg><h3>${t}</h3><p>${d}</p></div>`).join('');
+
+const faq=[
+ ['O atendimento é online ou presencial?','Os dois. A consulta online pode ser de 30 minutos (R$ 65) ou 1 hora (R$ 120), e as perguntas avulsas também são respondidas online. A consulta presencial é em Salesópolis e custa R$ 150: combine dia e horário pelo WhatsApp.'],
+ ['Como recebo a minha leitura?','Pelo WhatsApp, em áudio ou vídeo gravado, ou ao vivo por chamada. Você escolhe o formato que for mais confortável.'],
+ ['Quais oráculos são usados?','Rogério trabalha com o tarot e com o baralho cigano.'],
+ ['O tarot prevê o futuro?','O tarot mostra tendências a partir do momento presente. O futuro continua em aberto: a leitura serve para você enxergar possibilidades e escolher com mais consciência.'],
+ ['Qual a diferença entre pergunta de sim ou não e pergunta detalhada?','Na pergunta de sim ou não a resposta é objetiva e direta. Na pergunta detalhada, as cartas são explicadas com contexto, motivos e um conselho para a situação.'],
+ ['Quando vale a pena a consulta completa?','Quando você quer olhar vários temas, entender um momento de mudança ou simplesmente conversar com calma. Em 30 minutos dá para focar em um ou dois assuntos; em 1 hora há tempo para aprofundar tudo.'],
+ ['Preciso acreditar para funcionar?','Não. Basta estar aberto à reflexão. Muitas pessoas chegam curiosas e saem com uma nova forma de enxergar a própria situação.'],
+ ['Como preparar boas perguntas?','Prefira perguntas sobre você e suas escolhas, como “o que preciso saber sobre…” ou “qual o melhor caminho para…”. Perguntas claras trazem respostas mais claras.']
+];
+document.getElementById('faqList').innerHTML=faq.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('');
+
+const servs=['Consulta completa — 1 hora (R$ 120)','Consulta completa — 30 minutos (R$ 65)','Consulta presencial em Salesópolis (R$ 150)','Pergunta de sim ou não — 1 pergunta (R$ 10)','Pergunta de sim ou não — 2 perguntas (R$ 15)','Pergunta detalhada — 1 pergunta (R$ 15)','Pergunta detalhada — 2 perguntas (R$ 25)'];
+const sel=document.getElementById('serv'),nome=document.getElementById('nome'),tema=document.getElementById('tema'),msg=document.getElementById('msg'),ok=document.getElementById('ok');
+sel.innerHTML=servs.map(s=>`<option>${s}</option>`).join('');
+const build=()=>{msg.textContent=`Olá, Rogério! Meu nome é ${nome.value.trim()||'…'}.\nGostaria de agendar: ${sel.value}.${tema.value.trim()?`\nTema: ${tema.value.trim()}`:''}\nQual o melhor horário?`;document.getElementById('wa').href='https://wa.me/5511972359594?text='+encodeURIComponent(msg.textContent);};
+[sel,nome,tema].forEach(e=>e.addEventListener('input',build));
+document.querySelectorAll('[data-s]').forEach(a=>a.addEventListener('click',()=>{sel.value=a.dataset.s;build();}));
+document.getElementById('f').addEventListener('submit',async e=>{e.preventDefault();build();try{await navigator.clipboard.writeText(msg.textContent);ok.textContent='Mensagem copiada. É só colar no WhatsApp do Rogério: +55 11 97235-9594.';}catch{ok.textContent='Não foi possível copiar automaticamente: selecione o texto acima e copie.';}});
+build();
+
+document.querySelectorAll('.dust').forEach(d=>{d.innerHTML=Array.from({length:22},()=>`<i style="left:${(Math.random()*100).toFixed(1)}%;top:${(Math.random()*100).toFixed(1)}%;animation-delay:-${(Math.random()*4).toFixed(2)}s;animation-duration:${(3+Math.random()*4).toFixed(2)}s;opacity:.${Math.floor(3+Math.random()*6)}"></i>`).join('');});
+if('IntersectionObserver' in window){
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.12});
+ document.querySelectorAll('.head,.card,.plan,.step,.blist li,.spread,details,form,.quote').forEach((el,i)=>{el.classList.add('rv');el.style.transitionDelay=(i%3*0.12)+'s';io.observe(el);});
+}
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
